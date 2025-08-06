@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { Moon, Sun } from "lucide-react";
 import { Header } from "./components/Header";
 import { MainPage } from "./components/MainPage";
-import { Navigation } from "./components/Navigation";
+import { NavigationDropdown } from "./components/NavigationDropdown";
 import { ExamSchedule } from "./components/ExamSchedule";
 import { NewsPage } from "./components/NewsPage";
 import { DonationSection } from "./components/DonationSection";
@@ -127,7 +127,7 @@ function App() {
         <>
           <Header isDarkMode={isDarkMode} />
 
-          <Navigation
+          <NavigationDropdown
             currentPage={currentPage}
             onNavigate={handleFullNavigation}
             isDarkMode={isDarkMode}
